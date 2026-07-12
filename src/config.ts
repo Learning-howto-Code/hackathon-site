@@ -12,7 +12,7 @@ export const EVENT_DURATION = '24 hours';
 export const EVENT_LOCATION = 'Bay Area, CA';
 export const EVENT_VENUE = 'Venue revealed soon';
 
-export const RSVP_URL = 'https://forms.fillout.com/PLACEHOLDER-rsvp';
+export const RSVP_URL = 'https://campfire.fillout.com/t/s8peQ39ZJUus';
 export const CONTACT_URL = 'https://forms.fillout.com/PLACEHOLDER-contact';
 export const SPONSOR_EMAIL = 'sponsors@PLACEHOLDER.dev';
 export const GENERAL_EMAIL = 'team@PLACEHOLDER.dev';
